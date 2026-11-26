@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sessionport"
+version = "0.1.0"
+description = "Move local coding conversations between Codex, Claude Code, and Antigravity"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [{name = "SessionPort contributors"}]
+dependencies = []
+
+[project.scripts]
+sessionport = "sessionport.cli:main"
+
+[tool.setuptools]
+packages = ["sessionport"]
